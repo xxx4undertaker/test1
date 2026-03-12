@@ -1,0 +1,24 @@
+2026-03-04 22:16:03,836 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 22:16:45,002 - INFO - API服务器启动在端口 5000
+2026-03-04 22:16:45,002 - INFO - API服务器已启动
+2026-03-04 22:16:49,990 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.105.137.13:5000
+2026-03-04 22:16:49,991 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 22:18:43,564 - INFO - API服务器已停止
+2026-03-04 23:17:13,148 - WARNING - [!] PaddleOCR加载失败: Unknown argument: det
+2026-03-04 23:17:13,150 - INFO - [*] 使用EasyOCR引擎
+2026-03-04 23:17:15,090 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-04 23:17:16,859 - INFO - [OK] EasyOCR加载完成
+2026-03-04 23:17:16,886 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:20,418 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:24,058 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:25,105 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:27,698 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:31,309 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:34,955 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:38,560 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:42,165 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:45,795 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'
+2026-03-04 23:17:49,302 - ERROR - PaddleOCR识别错误: 'ScreenTranslatorV2' object has no attribute 'paddle_ocr'

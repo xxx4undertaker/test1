@@ -1,0 +1,184 @@
+2026-03-05 09:56:26,498 - WARNING - [!] PaddleOCR加载失败: Unknown argument: rec
+2026-03-05 09:56:26,499 - INFO - [*] 使用EasyOCR引擎
+2026-03-05 09:56:30,508 - WARNING - [!] PaddleOCR加载失败: Unknown argument: rec
+2026-03-05 09:56:30,508 - INFO - [*] 使用EasyOCR引擎
+2026-03-05 09:56:30,517 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-05 09:56:30,517 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-05 09:56:34,165 - WARNING - [!] PaddleOCR加载失败: Unknown argument: rec
+2026-03-05 09:56:34,166 - INFO - [*] 使用EasyOCR引擎
+2026-03-05 09:56:34,169 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-05 09:56:36,529 - INFO - [OK] EasyOCR加载完成
+2026-03-05 09:56:36,594 - INFO - [OK] EasyOCR加载完成
+2026-03-05 09:56:36,730 - INFO - [OK] EasyOCR加载完成
+2026-03-05 09:59:08,119 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 09:59:08,123 - ERROR - PaddleOCR识别错误: PaddleOCR.predict() got an unexpected keyword argument 'cls'
+2026-03-05 09:59:21,582 - ERROR - PaddleOCR识别错误: PaddleOCR.predict() got an unexpected keyword argument 'cls'
+2026-03-05 10:02:04,179 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 10:02:05,779 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:07:07,504 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 10:07:08,698 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:19:24,973 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 10:19:26,651 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:19:31,767 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:50:20,330 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:50:31,658 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 10:50:31,672 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 10:50:33,460 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:50:33,471 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:11,136 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 10:54:12,311 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:17,022 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:21,666 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:26,544 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:31,199 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:35,849 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:40,512 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:45,128 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:49,880 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:54,860 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:54:59,814 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:04,791 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:09,685 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:14,979 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:20,245 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:25,243 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:30,282 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:35,527 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:40,631 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:45,596 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:50,559 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:55:55,512 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:00,572 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:05,558 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:10,448 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:15,387 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:20,468 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:25,598 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:30,701 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:35,791 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:41,021 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 10:56:45,929 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:04,215 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 11:01:04,216 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:05,421 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:09,015 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:10,042 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:13,636 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:14,713 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:18,297 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:19,296 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:22,882 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:23,941 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:27,511 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:28,586 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:32,183 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:33,197 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:36,809 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:37,926 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:41,610 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:42,799 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:46,462 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:47,941 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:51,579 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:52,749 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:01:56,460 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:01:57,660 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:02:01,302 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:02:02,480 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:02:06,172 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:02:07,477 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 11:02:11,220 - WARNING - 设置Paddle flags失败: Flag FLAGS_enable_pir_new_executor cannot set its value through this function.
+2026-03-05 11:09:10,618 - WARNING - [!] Tesseract错误: cannot access local variable 'os' where it is not associated with a value
+2026-03-05 11:09:10,619 - INFO - [*] 使用EasyOCR引擎
+2026-03-05 11:09:11,737 - INFO - OCR结果: tesseract - ⑮ > vibe coding > 酷 珈 悪 局 >
+①
+縄 手 ー 羞 亜 .
+【 | 來 敦 ...
+2026-03-05 11:09:14,163 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-05 11:09:16,580 - INFO - [OK] EasyOCR加载完成
+2026-03-05 11:09:23,156 - INFO - OCR校正完成: ⑮ > vibe coding > 酷 ... -> ⑮ > vibe coding > 酷 ...
+2026-03-05 11:09:30,907 - INFO - OCR结果: tesseract - 『 = ー ー ミ 許
+P
+縄 ろ カ ナ キ 人 鴨 須 伸 び る 、 他 の る 『”
+t 閻...
+2026-03-05 11:09:37,554 - INFO - OCR校正完成: 『 = ー ー ミ 許
+P
+縄 ろ カ ... -> 『 = ー ー ミ 許
+P
+縄 ろ カ ...
+2026-03-05 11:09:43,426 - INFO - OCR结果: tesseract - ン ー aad 談 、 ー
+ー の ー _
+‥丿〝 ジ ① ー 一 ー
+國 ー っ ー
+ー ク ダ ...
+2026-03-05 12:36:32,616 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 12:36:34,601 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 12:36:39,951 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 12:36:45,312 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 12:36:50,664 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 12:36:55,989 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 12:37:01,400 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 12:37:07,061 - ERROR - PaddleOCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-05 14:10:51,783 - INFO - [OK] PaddleOCR引擎已就绪 (日语支持)
+2026-03-05 14:10:53,132 - WARNING - [!] PaddleOCR不兼容Python 3.13，回退到其他引擎: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+

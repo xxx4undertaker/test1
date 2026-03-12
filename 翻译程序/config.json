@@ -1,0 +1,25 @@
+{
+  "api_key": "1602305084484a11b6c3e1f1df8a6074.IpmEoQeYhnQxDJJg",
+  "target_lang": "zh-CN",
+  "last_region": [
+    130,
+    152,
+    1144,
+    586
+  ],
+  "floating_opacity": 0.85,
+  "font_size": 14,
+  "show_original": true,
+  "monitor_interval": 3,
+  "ocr_correct": true,
+  "provider": "zhipu",
+  "hotkey": "f9",
+  "minimize_to_tray": true,
+  "ocr_engine": "paddleocr",
+  "image_enhance": true,
+  "contrast": 1.5,
+  "sharpness": 2.0,
+  "api_port": 5000,
+  "floating_position": "right",
+  "auto_translate": true
+}

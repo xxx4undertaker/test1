@@ -1,0 +1,21 @@
+2026-03-06 11:03:11,513 - INFO - [OK] PaddleOCR引擎已就绪
+2026-03-06 11:03:12,546 - ERROR - OCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-06 11:04:45,865 - ERROR - [X] PaddleOCR加载失败: Unknown argument: show_log
+2026-03-06 11:11:27,144 - INFO - [OK] PaddleOCR引擎已就绪
+2026-03-06 11:11:28,101 - ERROR - OCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-06 11:19:21,183 - ERROR - [X] PaddleOCR加载失败: `use_angle_cls` and `use_textline_orientation` are mutually exclusive.
+2026-03-06 11:24:02,830 - INFO - [OK] PaddleOCR引擎已就绪
+2026-03-06 11:24:03,693 - ERROR - OCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-06 11:25:18,075 - INFO - [OK] PaddleOCR引擎已就绪
+2026-03-06 11:25:18,898 - ERROR - OCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-06 11:30:55,253 - ERROR - [X] PaddleOCR加载失败: 'paddle.base.libpaddle.AnalysisConfig' object has no attribute 'set_optimization_level'
+2026-03-06 11:36:04,138 - INFO - [OK] PaddleOCR引擎已就绪
+2026-03-06 11:36:05,034 - ERROR - OCR识别错误: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+2026-03-06 12:22:49,168 - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2026-03-06 12:22:50,935 - INFO - [OK] EasyOCR引擎已就绪
+2026-03-06 12:22:59,207 - INFO - OCR校正完成
